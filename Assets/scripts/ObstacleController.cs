@@ -12,6 +12,7 @@ public class ObstacleController : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        transform.Translate(Vector3.left*0.05f);
+        transform.Translate(Vector3.left*5f*Time.deltaTime);
+        if(transform.position.x<-15) Destroy(this.gameObject);
     }
 }
